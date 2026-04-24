@@ -1,0 +1,13 @@
+{
+  "name": "harmonica-key-change",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "csv-parse": "^6.2.1"
+  }
+}
